@@ -14,6 +14,7 @@ last clause, with nothing spent explaining the scare.
 import os
 import sys
 
+# Fixer note (v3.1): entry text unchanged — comment-only revision in a second session.
 ENTRY = (
     "My agent drafts my apologies before I know I've done anything wrong. "
     "It drafted one this morning, to someone I've never met, "
